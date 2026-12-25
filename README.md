@@ -13,6 +13,7 @@ Looking for an Ausbildung in Germany as Fachinformatiker (2027).
 | [Memora](https://github.com/slimecoding2025/Memora) | Private notes app | React, TypeScript, Supabase |
 | [Novacloud](https://github.com/slimecoding2025/Novacloud) | Self-hosted cloud management platform | Python |
 | [Aurazur](https://github.com/slimecoding2025/Aurazur) | Real estate platform for Nabeul and Hammamet | React, Vite |
+| [netkit](https://github.com/slimecoding2025/netkit) | Command line tool for subnetting and TCP port checks | Python |
 
 ## Skills
 
